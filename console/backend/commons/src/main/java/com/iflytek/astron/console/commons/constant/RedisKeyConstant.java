@@ -1,7 +1,7 @@
 package com.iflytek.astron.console.commons.constant;
 
 /**
- * @author yingpeng Store Redis-related prefix keys
+ * @author fengrunzhi yingpeng Store Redis-related prefix keys
  */
 public class RedisKeyConstant {
 

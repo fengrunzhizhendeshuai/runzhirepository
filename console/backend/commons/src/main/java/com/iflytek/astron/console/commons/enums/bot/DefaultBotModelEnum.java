@@ -3,7 +3,7 @@ package com.iflytek.astron.console.commons.enums.bot;
 import com.iflytek.astron.console.commons.util.I18nUtil;
 
 /**
- * @author mingsuiyongheng Default model enum class
+ * @author fengrunzhi mingsuiyongheng Default model enum class
  */
 public enum DefaultBotModelEnum {
     X1("default.bot.model.x1", "x1", "https://openres.xfyun.cn/xfyundoc/2025-09-24/e9b74fbb-c2d6-4f4a-8c07-0ea7f03ee03a/1758681839941/icon.png"),

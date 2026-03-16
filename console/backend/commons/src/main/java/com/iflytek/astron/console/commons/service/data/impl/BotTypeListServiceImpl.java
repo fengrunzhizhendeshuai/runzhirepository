@@ -10,7 +10,7 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 /**
- * @author yun-zhi-ztl
+ * @author fengrunzhi yun-zhi-ztl
  */
 @Service
 public class BotTypeListServiceImpl implements BotTypeListService {

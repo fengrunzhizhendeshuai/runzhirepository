@@ -23,7 +23,7 @@ import java.util.function.Supplier;
 import java.util.stream.Stream;
 
 /**
- * @author mingsuiyongheng
+ * @author fengrunzhi mingsuiyongheng
  */
 @Slf4j
 public class SseEmitterUtil {

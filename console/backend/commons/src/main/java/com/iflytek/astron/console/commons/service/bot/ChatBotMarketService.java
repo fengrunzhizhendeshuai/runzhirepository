@@ -6,7 +6,7 @@ import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * @author yun-zhi-ztl
+ * @author fengrunzhi yun-zhi-ztl
  */
 public interface ChatBotMarketService {
     Page<ChatBotMarket> getBotPage(Integer type, String search, Integer pageSize, Integer page);

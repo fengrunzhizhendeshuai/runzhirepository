@@ -16,7 +16,7 @@ import java.util.List;
  *
  * </p>
  *
- * @author mingsuiyongheng
+ * @author fengrunzhi mingsuiyongheng
  */
 @Data
 public class ChatBotListDto implements Serializable {

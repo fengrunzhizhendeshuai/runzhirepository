@@ -5,7 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 /**
- * @author yingpeng Bot chat parameters
+ * @author fengrunzhi yingpeng Bot chat parameters
  */
 @Data
 @AllArgsConstructor

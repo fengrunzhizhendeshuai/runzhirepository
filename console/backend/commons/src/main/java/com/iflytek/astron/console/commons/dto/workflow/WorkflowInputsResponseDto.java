@@ -10,7 +10,7 @@ import java.util.Map;
  * Workflow input type response DTO. Corresponds to the return result of the original interface:
  * getInputsType
  *
- * @author Omuigix
+ * @author fengrunzhi Omuigix
  */
 @Data
 @Schema(name = "WorkflowInputsResponseDto", description = "Workflow input type response")

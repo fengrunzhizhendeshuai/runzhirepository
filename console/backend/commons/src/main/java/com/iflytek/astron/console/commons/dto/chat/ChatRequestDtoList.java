@@ -5,7 +5,7 @@ import lombok.Data;
 import java.util.LinkedList;
 
 /**
- * @author mingsuiyongheng
+ * @author fengrunzhi mingsuiyongheng
  */
 @Data
 public class ChatRequestDtoList {

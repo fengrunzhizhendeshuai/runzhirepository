@@ -1,7 +1,7 @@
 package com.iflytek.astron.console.commons.enums.bot;
 
 /**
- * @author yingpeng
+ * @author fengrunzhi yingpeng
  */
 public enum BotTypeEnum {
 

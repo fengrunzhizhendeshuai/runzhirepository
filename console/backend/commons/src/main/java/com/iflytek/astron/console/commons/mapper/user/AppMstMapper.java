@@ -5,7 +5,7 @@ import com.iflytek.astron.console.commons.entity.user.AppMst;
 import org.apache.ibatis.annotations.Mapper;
 
 /**
- * @author yun-zhi-ztl
+ * @author fengrunzhi yun-zhi-ztl
  */
 @Mapper
 public interface AppMstMapper extends BaseMapper<AppMst> {

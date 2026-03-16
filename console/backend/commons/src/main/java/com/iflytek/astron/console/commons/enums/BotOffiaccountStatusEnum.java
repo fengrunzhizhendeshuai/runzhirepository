@@ -5,7 +5,7 @@ import lombok.Getter;
 /**
  * Binding status enum for agent and WeChat official account
  *
- * @author Omuigix
+ * @author fengrunzhi Omuigix
  */
 @Getter
 public enum BotOffiaccountStatusEnum {

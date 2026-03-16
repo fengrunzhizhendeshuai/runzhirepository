@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * Workflow information response DTO
  *
- * @author yingpeng
+ * @author fengrunzhi yingpeng
  */
 @Data
 @NoArgsConstructor

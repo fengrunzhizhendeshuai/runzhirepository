@@ -3,7 +3,7 @@ package com.iflytek.astron.console.commons.service.bot;
 import java.util.List;
 
 /**
- * @author yun-zhi-ztl
+ * @author fengrunzhi yun-zhi-ztl
  */
 public interface BotDatasetService {
     void deleteByBotId(Integer botId);

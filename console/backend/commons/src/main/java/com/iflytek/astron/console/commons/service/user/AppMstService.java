@@ -5,7 +5,7 @@ import com.iflytek.astron.console.commons.entity.user.AppMst;
 import java.util.List;
 
 /**
- * @author yun-zhi-ztl
+ * @author fengrunzhi yun-zhi-ztl
  */
 public interface AppMstService {
     boolean exist(String appName);

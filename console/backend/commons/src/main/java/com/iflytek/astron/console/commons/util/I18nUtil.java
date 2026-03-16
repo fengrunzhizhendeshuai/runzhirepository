@@ -15,7 +15,7 @@ import org.slf4j.LoggerFactory;
  * The class relies on Spring's ApplicationContext for message resolution and HTTP request context
  * for locale information.
  *
- * @author Astron Console Team
+ * @author fengrunzhi Astron Console Team
  * @since 1.0
  */
 public class I18nUtil {

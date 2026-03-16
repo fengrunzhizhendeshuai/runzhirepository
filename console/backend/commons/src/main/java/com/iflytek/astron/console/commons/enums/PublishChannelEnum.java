@@ -5,7 +5,7 @@ import lombok.Getter;
 /**
  * Publishing Channel Enumeration
  *
- * @author Omuigix
+ * @author fengrunzhi Omuigix
  */
 @Getter
 public enum PublishChannelEnum {

@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Data;
 
 /**
- * @author mingsuiyongheng
+ * @author fengrunzhi mingsuiyongheng
  */
 @Data
 @JsonInclude(JsonInclude.Include.NON_NULL)

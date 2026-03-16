@@ -18,7 +18,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 /**
  * Bot list query request DTO corresponding to BotMarketForm in legacy code
  *
- * @author Omuigix
+ * @author fengrunzhi Omuigix
  */
 @Data
 @Builder

@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 /**
  * Bot WeChat Official Account Binding Information
  *
- * @author Omuigix
+ * @author fengrunzhi Omuigix
  */
 @Data
 @Builder
